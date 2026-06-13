@@ -1,0 +1,2 @@
+software.amazon.smithy.mqtt.traits.validators.MqttTopicConflictValidator
+software.amazon.smithy.mqtt.traits.validators.MqttTopicLabelValidator

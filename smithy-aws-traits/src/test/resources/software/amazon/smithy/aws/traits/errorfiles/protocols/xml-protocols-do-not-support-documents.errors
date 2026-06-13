@@ -1,0 +1,1 @@
+[ERROR] smithy.example#Operation1Input$foo: Found an incompatible shape when validating the constraints of the `aws.protocols#awsQuery` trait attached to `smithy.example#InvalidExample`: Document types are not supported with awsQuery | UnsupportedProtocolDocument
